@@ -1,0 +1,269 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1440
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.80,0:00:04.52,Default,,0,0,0,,Water.
+Dialogue: 0,0:00:05.12,0:00:06.68,Default,,0,0,0,,Earth.
+Dialogue: 0,0:00:06.96,0:00:08.60,Default,,0,0,0,,Fire.
+Dialogue: 0,0:00:08.92,0:00:10.16,Default,,0,0,0,,Air.
+Dialogue: 0,0:00:11.16,0:00:14.48,Default,,0,0,0,,Long ago, the four nations\Nlived together in harmony.
+Dialogue: 0,0:00:15.04,0:00:18.40,Default,,0,0,0,,Then everything changed\Nwhen the Fire Nation attacked.
+Dialogue: 0,0:00:19.24,0:00:23.12,Default,,0,0,0,,Only the Avatar, master of all\Nfour elements, could stop them.
+Dialogue: 0,0:00:23.20,0:00:25.12,Default,,0,0,0,,But when the world needed him most,
+Dialogue: 0,0:00:25.20,0:00:26.44,Default,,0,0,0,,he vanished.
+Dialogue: 0,0:00:26.80,0:00:30.36,Default,,0,0,0,,100 years passed and my brother and I\Ndiscovered the new Avatar.
+Dialogue: 0,0:00:30.60,0:00:32.04,Default,,0,0,0,,An airbender named Aang.
+Dialogue: 0,0:00:32.24,0:00:34.36,Default,,0,0,0,,And although his airbending\Nskills are great,
+Dialogue: 0,0:00:34.44,0:00:36.76,Default,,0,0,0,,he has a lot to learn before\Nhe's ready to save anyone.
+Dialogue: 0,0:00:36.84,0:00:37.84,Default,,0,0,0,,Oof.
+Dialogue: 0,0:00:38.16,0:00:40.76,Default,,0,0,0,,But I believe Aang can save the world.
+Dialogue: 0,0:00:48.92,0:00:50.56,Default,,0,0,0,,I'm losing this war.
+Dialogue: 0,0:00:50.76,0:00:52.72,Default,,0,0,0,,I'm letting the whole world down.
+Dialogue: 0,0:00:52.88,0:00:56.08,Default,,0,0,0,,I should have seen this war coming,\Nand prevented it.
+Dialogue: 0,0:00:56.48,0:00:59.72,Default,,0,0,0,,For so long, I thought that\Nif my dad accepted me, I'd be happy.
+Dialogue: 0,0:00:59.92,0:01:01.84,Default,,0,0,0,,I'm back home now. My dad talks to me.
+Dialogue: 0,0:01:01.92,0:01:03.32,Default,,0,0,0,,Everything should be perfect, right?
+Dialogue: 0,0:01:03.40,0:01:05.44,Default,,0,0,0,,I should be happy now, but I'm not.
+Dialogue: 0,0:01:05.88,0:01:08.72,Default,,0,0,0,,Please, uncle, I'm so confused.\NI need your help.
+Dialogue: 0,0:01:09.96,0:01:12.16,Default,,0,0,0,,Forget it. I'll solve this myself.
+Dialogue: 0,0:01:12.28,0:01:13.88,Default,,0,0,0,,Waste away in here for all I care.
+Dialogue: 0,0:01:21.64,0:01:26.00,Default,,0,0,0,,Aang, it's time you learned\Nmy history with Fire Lord Sozin.
+Dialogue: 0,0:01:26.36,0:01:31.64,Default,,0,0,0,,You need to understand how the war began\Nif you want to know how to end it.
+Dialogue: 0,0:01:32.68,0:01:36.84,Default,,0,0,0,,Meet my on my home island\Non the day of the summer solstice.
+Dialogue: 0,0:01:39.36,0:01:40.68,Default,,0,0,0,,Okay, Roku.
+Dialogue: 0,0:01:53.68,0:01:56.64,Default,,0,0,0,,"You need to know the story\Nof your great-grandfather's demise.
+Dialogue: 0,0:01:57.04,0:01:58.96,Default,,0,0,0,,"It will reveal your own destiny."
+Dialogue: 0,0:02:11.88,0:02:12.88,Default,,0,0,0,,There it is.
+Dialogue: 0,0:02:13.12,0:02:14.96,Default,,0,0,0,,That's Roku's home.
+Dialogue: 0,0:02:17.04,0:02:19.44,Default,,0,0,0,,But, there's nothing here.
+Dialogue: 0,0:02:20.92,0:02:22.48,Default,,0,0,0,,Yes, there is.
+Dialogue: 0,0:02:22.72,0:02:24.08,Default,,0,0,0,,An entire village.
+Dialogue: 0,0:02:24.24,0:02:25.88,Default,,0,0,0,,Hundreds of houses.
+Dialogue: 0,0:02:26.08,0:02:28.28,Default,,0,0,0,,All completely buried in ash.
+Dialogue: 0,0:02:32.96,0:02:35.88,Default,,0,0,0,,It's never too early for\Na sitting with the court painter, Zuko.
+Dialogue: 0,0:02:36.20,0:02:38.36,Default,,0,0,0,,Make sure he gets your good side.
+Dialogue: 0,0:02:39.32,0:02:40.48,Default,,0,0,0,,Wait.
+Dialogue: 0,0:02:40.80,0:02:41.96,Default,,0,0,0,,I need to ask you something.
+Dialogue: 0,0:02:42.32,0:02:44.28,Default,,0,0,0,,What do you remember about\Nour great-grandfather's history?
+Dialogue: 0,0:02:44.72,0:02:45.76,Default,,0,0,0,,Zuko.
+Dialogue: 0,0:02:45.84,0:02:47.64,Default,,0,0,0,,It's so strange how your mind works.
+Dialogue: 0,0:02:48.44,0:02:50.56,Default,,0,0,0,,Fire Lord Sozin began the war, of course.
+Dialogue: 0,0:02:50.68,0:02:53.36,Default,,0,0,0,,He spent his early years\Nsecretly preparing for it
+Dialogue: 0,0:02:53.52,0:02:55.44,Default,,0,0,0,,But he was as patient as he was clever.
+Dialogue: 0,0:02:55.68,0:02:59.16,Default,,0,0,0,,He famously waited for the comet,\Nlater renamed Sozin's comet
+Dialogue: 0,0:02:59.40,0:03:02.68,Default,,0,0,0,,and used its power to launch\Nhis full-scale invasion of the world.
+Dialogue: 0,0:03:03.08,0:03:06.24,Default,,0,0,0,,In the end, he died\Na very old and successful man.
+Dialogue: 0,0:03:06.40,0:03:07.88,Default,,0,0,0,,But how did he die?
+Dialogue: 0,0:03:07.96,0:03:10.44,Default,,0,0,0,,Didn't you pay any attention in school,\NZuko?
+Dialogue: 0,0:03:10.76,0:03:12.56,Default,,0,0,0,,He died peacefully, in his sleep.
+Dialogue: 0,0:03:12.64,0:03:13.60,Default,,0,0,0,,He was ancient.
+Dialogue: 0,0:03:42.12,0:03:43.88,Default,,0,0,0,,What does it mean?
+Dialogue: 0,0:03:50.80,0:03:55.24,Default,,0,0,0,,"The Fire Sages keep the secret history\Nin the Dragonbone Catacombs."
+Dialogue: 0,0:04:49.60,0:04:51.80,Default,,0,0,0,,"The Final Testament of Fire Lord Sozin."
+Dialogue: 0,0:04:52.68,0:04:54.28,Default,,0,0,0,,Come, Aang.
+Dialogue: 0,0:04:55.16,0:04:56.40,Default,,0,0,0,,Where are we going?
+Dialogue: 0,0:04:56.68,0:04:58.36,Default,,0,0,0,,To visit my past.
+Dialogue: 0,0:04:58.84,0:05:00.76,Default,,0,0,0,,Our shared past.
+Dialogue: 0,0:05:02.52,0:05:06.68,Default,,0,0,0,,As I feel my own life dimming,\NI can't help but think
+Dialogue: 0,0:05:06.76,0:05:10.00,Default,,0,0,0,,of a time when everything\Nwas so much brighter.
+Dialogue: 0,0:05:11.72,0:05:13.48,Default,,0,0,0,,I remember my friend.
+Dialogue: 0,0:05:28.04,0:05:29.76,Default,,0,0,0,,Looks like I win again, Roku.
+Dialogue: 0,0:05:30.12,0:05:31.24,Default,,0,0,0,,Are you kidding?
+Dialogue: 0,0:05:31.32,0:05:33.08,Default,,0,0,0,,The tree root did all the work.
+Dialogue: 0,0:05:34.68,0:05:36.48,Default,,0,0,0,,Nice one, Sozin.
+Dialogue: 0,0:05:36.56,0:05:38.80,Default,,0,0,0,,You were friends with Fire Lord Sozin?
+Dialogue: 0,0:05:39.28,0:05:43.92,Default,,0,0,0,,Back then he was just Prince Sozin,\Nand he was my best friend.
+Dialogue: 0,0:05:48.40,0:05:49.44,Default,,0,0,0,,Say something to her.
+Dialogue: 0,0:05:56.84,0:05:59.40,Default,,0,0,0,,Love is hard when you're young.
+Dialogue: 0,0:05:59.76,0:06:01.16,Default,,0,0,0,,You don't have to tell me.
+Dialogue: 0,0:06:01.36,0:06:02.40,Default,,0,0,0,,Don't worry.
+Dialogue: 0,0:06:02.56,0:06:03.80,Default,,0,0,0,,It gets better.
+Dialogue: 0,0:06:04.00,0:06:05.44,Default,,0,0,0,,Now come with me.
+Dialogue: 0,0:06:05.84,0:06:07.84,Default,,0,0,0,,We have a party to attend.
+Dialogue: 0,0:06:08.68,0:06:10.36,Default,,0,0,0,,Wait, whose party is it?
+Dialogue: 0,0:06:11.20,0:06:15.40,Default,,0,0,0,,Sozin and I shared many things,\Nincluding a birthday.
+Dialogue: 0,0:06:26.64,0:06:28.28,Default,,0,0,0,,Did something happen to my father?
+Dialogue: 0,0:06:28.36,0:06:29.48,Default,,0,0,0,,No, Prince Sozin.
+Dialogue: 0,0:06:29.80,0:06:31.20,Default,,0,0,0,,We are not here for you.
+Dialogue: 0,0:06:31.60,0:06:34.36,Default,,0,0,0,,We are here to announce\Nthe identity of the next Avatar.
+Dialogue: 0,0:06:36.44,0:06:41.28,Default,,0,0,0,,It is our honor to serve you, Avatar Roku.
+Dialogue: 0,0:06:52.44,0:06:54.92,Default,,0,0,0,,Soon, the day came\Nwhen my friend Roku
+Dialogue: 0,0:06:55.00,0:06:58.92,Default,,0,0,0,,had to leave the Fire Nation\Nand face his destiny as the Avatar.
+Dialogue: 0,0:06:59.68,0:07:04.60,Default,,0,0,0,,He needed to travel the world\Nso he could master the other elements.
+Dialogue: 0,0:07:05.16,0:07:08.28,Default,,0,0,0,,Hey, why aren't you packed yet,\Nall-powerful Avatar?
+Dialogue: 0,0:07:10.60,0:07:14.52,Default,,0,0,0,,Come on, show me how it's done\Nusing all four kinds of bending.
+Dialogue: 0,0:07:17.48,0:07:20.28,Default,,0,0,0,,I started packing,\Nbut then the Fire Sages told me
+Dialogue: 0,0:07:20.36,0:07:22.60,Default,,0,0,0,,I won't need any\Nworldly possessions anymore.
+Dialogue: 0,0:07:25.00,0:07:26.52,Default,,0,0,0,,It happened so fast.
+Dialogue: 0,0:07:26.60,0:07:28.12,Default,,0,0,0,,Everything's gonna be different now.
+Dialogue: 0,0:07:31.72,0:07:32.68,Default,,0,0,0,,Here.
+Dialogue: 0,0:07:32.76,0:07:34.48,Default,,0,0,0,,I hope you're at least\Nallowed to have this.
+Dialogue: 0,0:07:35.12,0:07:36.76,Default,,0,0,0,,But this is a royal artifact.
+Dialogue: 0,0:07:37.56,0:07:39.48,Default,,0,0,0,,It's supposed to be worn\Nby the crown prince.
+Dialogue: 0,0:07:39.76,0:07:40.92,Default,,0,0,0,,I want you to have it.
+Dialogue: 0,0:08:02.92,0:08:05.24,Default,,0,0,0,,Do they have bathrooms\Nin the Spirit World?
+Dialogue: 0,0:08:05.56,0:08:07.56,Default,,0,0,0,,As a matter of fact, they do not.
+Dialogue: 0,0:08:10.80,0:08:13.00,Default,,0,0,0,,Hey, we're almost at\Nthe Southern Air Temple.
+Dialogue: 0,0:08:13.20,0:08:16.44,Default,,0,0,0,,This was the first stop\Non my Avatar journey.
+Dialogue: 0,0:08:16.88,0:08:20.40,Default,,0,0,0,,It was the place where I was\Ntrained to master airbending,
+Dialogue: 0,0:08:20.48,0:08:25.24,Default,,0,0,0,,and also where I met\Nan old friend of yours, monk Gyatso.
+Dialogue: 0,0:08:25.64,0:08:26.64,Default,,0,0,0,,No way!
+Dialogue: 0,0:08:31.72,0:08:33.80,Default,,0,0,0,,Hey, Gyatso,\Nyou want to see a new glider trick?
+Dialogue: 0,0:08:38.24,0:08:39.88,Default,,0,0,0,,Check this out.
+Dialogue: 0,0:08:41.72,0:08:42.68,Default,,0,0,0,,He's air-surfing.
+Dialogue: 0,0:08:43.12,0:08:44.88,Default,,0,0,0,,I can't believe I never thought of that.
+Dialogue: 0,0:08:56.40,0:08:58.32,Default,,0,0,0,,That's amazing.
+Dialogue: 0,0:08:58.40,0:09:01.04,Default,,0,0,0,,I can't believe you were friends\Nwith monk Gyatso just like I was.
+Dialogue: 0,0:09:01.56,0:09:07.68,Default,,0,0,0,,Some friendships are so strong,\Nthey can even transcend lifetimes.
+Dialogue: 0,0:09:11.00,0:09:16.64,Default,,0,0,0,,After my years mastering airbending,\NI traveled to the Northern Water Tribe.
+Dialogue: 0,0:09:17.12,0:09:20.56,Default,,0,0,0,,Waterbending was\Nespecially challenging for me.
+Dialogue: 0,0:09:24.08,0:09:26.76,Default,,0,0,0,,But in time, I mastered it as well.
+Dialogue: 0,0:09:40.92,0:09:43.00,Default,,0,0,0,,I moved on to the Earth Kingdom.
+Dialogue: 0,0:09:46.56,0:09:52.04,Default,,0,0,0,,My earthbending master, Sud,\Nwas uncompromising, stubborn, and blunt.
+Dialogue: 0,0:09:54.52,0:09:56.96,Default,,0,0,0,,And a lifelong friend.
+Dialogue: 0,0:10:10.20,0:10:15.52,Default,,0,0,0,,It was bitter work,\Nbut the results were worth it.
+Dialogue: 0,0:10:23.20,0:10:26.92,Default,,0,0,0,,Twelve long years passed\Nbefore I saw my friend again.
+Dialogue: 0,0:10:27.76,0:10:32.04,Default,,0,0,0,,When Roku returned,\Nhe was a fully realized Avatar,
+Dialogue: 0,0:10:32.52,0:10:34.28,Default,,0,0,0,,and I had changed as well.
+Dialogue: 0,0:10:34.68,0:10:38.04,Default,,0,0,0,,Sozin, or should I say, Fire Lord.
+Dialogue: 0,0:10:38.20,0:10:41.60,Default,,0,0,0,,Customarily, my subjects bow\Nbefore greeting me,
+Dialogue: 0,0:10:43.04,0:10:44.80,Default,,0,0,0,,but you're the exception.
+Dialogue: 0,0:10:47.08,0:10:50.84,Default,,0,0,0,,After all these years,\Nhe was still my best friend.
+Dialogue: 0,0:10:51.40,0:10:55.12,Default,,0,0,0,,And a few months later,\Nhe was my best man.
+Dialogue: 0,0:10:59.04,0:11:01.92,Default,,0,0,0,,Roku, it's that girl\Nwho didn't even know you were alive.
+Dialogue: 0,0:11:02.04,0:11:03.16,Default,,0,0,0,,Ta Min.
+Dialogue: 0,0:11:03.56,0:11:05.32,Default,,0,0,0,,I was persistent.
+Dialogue: 0,0:11:05.44,0:11:09.00,Default,,0,0,0,,When love is real, it finds a way.
+Dialogue: 0,0:11:09.80,0:11:13.88,Default,,0,0,0,,And being the Avatar doesn't hurt\Nyour chances with the ladies, either.
+Dialogue: 0,0:11:14.28,0:11:17.92,Default,,0,0,0,,On wedding days, we look\Nto the future with optimism and joy.
+Dialogue: 0,0:11:18.72,0:11:21.84,Default,,0,0,0,,I had my own vision for a brighter future.
+Dialogue: 0,0:11:23.72,0:11:24.76,Default,,0,0,0,,Excuse me.
+Dialogue: 0,0:11:25.48,0:11:27.16,Default,,0,0,0,,May I borrow him for a moment?
+Dialogue: 0,0:11:27.44,0:11:29.52,Default,,0,0,0,,It's not very traditional, but okay.
+Dialogue: 0,0:11:32.28,0:11:33.56,Default,,0,0,0,,What's on your mind?
+Dialogue: 0,0:11:34.24,0:11:36.92,Default,,0,0,0,,I've been thinking hard about\Nthe state of the world lately.
+Dialogue: 0,0:11:37.00,0:11:38.44,Default,,0,0,0,,Sozin, it's my wedding.
+Dialogue: 0,0:11:38.52,0:11:39.48,Default,,0,0,0,,Have a cookie.
+Dialogue: 0,0:11:39.56,0:11:41.40,Default,,0,0,0,,Dance with someone. Lighten up.
+Dialogue: 0,0:11:41.60,0:11:43.76,Default,,0,0,0,,I know, I know, but just hear me out.
+Dialogue: 0,0:11:46.20,0:11:49.08,Default,,0,0,0,,Right from the start,\NI was destined to be Fire Lord,
+Dialogue: 0,0:11:49.84,0:11:53.40,Default,,0,0,0,,and although we didn't always know it,\Nyou were destined to be the Avatar.
+Dialogue: 0,0:11:53.88,0:11:57.12,Default,,0,0,0,,It's an amazing stroke of fate\Nwe know each other so well, isn't it?
+Dialogue: 0,0:11:57.92,0:12:00.40,Default,,0,0,0,,Together, we could do anything.
+Dialogue: 0,0:12:00.76,0:12:02.88,Default,,0,0,0,,Yeah, we could.
+Dialogue: 0,0:12:03.32,0:12:07.32,Default,,0,0,0,,Our nation is enjoying\Nan unprecedented time of peace and wealth.
+Dialogue: 0,0:12:07.40,0:12:11.76,Default,,0,0,0,,Our people are happy,\Nand we're so fortunate in so many ways.
+Dialogue: 0,0:12:12.16,0:12:13.64,Default,,0,0,0,,Where are you going with this?
+Dialogue: 0,0:12:14.48,0:12:15.84,Default,,0,0,0,,I've been thinking.
+Dialogue: 0,0:12:15.92,0:12:18.84,Default,,0,0,0,,We should share this prosperity\Nwith the rest of the world.
+Dialogue: 0,0:12:19.32,0:12:22.40,Default,,0,0,0,,In our hands\Nis the most successful empire in history.
+Dialogue: 0,0:12:22.80,0:12:24.40,Default,,0,0,0,,It's time we expanded it.
+Dialogue: 0,0:12:24.80,0:12:28.48,Default,,0,0,0,,No. The four nations are meant\Nto be just that: four.
+Dialogue: 0,0:12:28.68,0:12:31.68,Default,,0,0,0,,Roku, you haven't even stopped\Nto consider the possibilities.
+Dialogue: 0,0:12:31.88,0:12:33.76,Default,,0,0,0,,There are no possibilities.
+Dialogue: 0,0:12:34.00,0:12:35.64,Default,,0,0,0,,This is the last\NI want to hear about this.
+Dialogue: 0,0:12:37.76,0:12:41.24,Default,,0,0,0,,That was my first\Nreal test as the Avatar.
+Dialogue: 0,0:12:41.48,0:12:44.96,Default,,0,0,0,,Unfortunately, it was many years\Nbefore I learned that Sozin
+Dialogue: 0,0:12:45.04,0:12:48.76,Default,,0,0,0,,had gone ahead with his plan,\Ndespite my warning.
+Dialogue: 0,0:13:02.88,0:13:04.76,Default,,0,0,0,,I've seen the colony, Sozin.
+Dialogue: 0,0:13:04.84,0:13:07.60,Default,,0,0,0,,How dare you occupy\NEarth Kingdom territory?
+Dialogue: 0,0:13:08.16,0:13:11.28,Default,,0,0,0,,How dare you,\Na citizen of the Fire Nation,
+Dialogue: 0,0:13:11.40,0:13:13.64,Default,,0,0,0,,address your Fire Lord this way?
+Dialogue: 0,0:13:14.44,0:13:17.28,Default,,0,0,0,,Your loyalty is to our nation first.
+Dialogue: 0,0:13:17.36,0:13:19.48,Default,,0,0,0,,Anything less makes you a traitor.
+Dialogue: 0,0:13:19.88,0:13:21.28,Default,,0,0,0,,Don't do this, Sozin.
+Dialogue: 0,0:13:21.48,0:13:23.12,Default,,0,0,0,,Don't challenge me.
+Dialogue: 0,0:13:23.20,0:13:24.88,Default,,0,0,0,,It will only end badly.
+Dialogue: 0,0:13:26.48,0:13:27.68,Default,,0,0,0,,It's over.
+Dialogue: 0,0:13:59.20,0:14:01.20,Default,,0,0,0,,I'm sparing you, Sozin.
+Dialogue: 0,0:14:01.52,0:14:05.12,Default,,0,0,0,,I'm letting you go\Nin the name of our past friendship.
+Dialogue: 0,0:14:05.20,0:14:08.52,Default,,0,0,0,,But I warn you,\Neven a single step out of line
+Dialogue: 0,0:14:08.60,0:14:11.64,Default,,0,0,0,,will result in your permanent end.
+Dialogue: 0,0:14:24.36,0:14:26.60,Default,,0,0,0,,Sozin and I didn't speak\Nor see each other
+Dialogue: 0,0:14:26.68,0:14:29.48,Default,,0,0,0,,for 25 years after our battle.
+Dialogue: 0,0:14:30.04,0:14:34.40,Default,,0,0,0,,I spent most of my spare time here,\Nat my home.
+Dialogue: 0,0:14:52.80,0:14:54.48,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:15:26.80,0:15:29.28,Default,,0,0,0,,Roku's island was 100 miles away.
+Dialogue: 0,0:15:29.80,0:15:32.32,Default,,0,0,0,,But I could still feel it rumbling,
+Dialogue: 0,0:15:32.68,0:15:34.84,Default,,0,0,0,,and see the black plume of smoke.
+Dialogue: 0,0:15:35.28,0:15:38.52,Default,,0,0,0,,I had never seen anything\Nlike this catastrophe.
+Dialogue: 0,0:16:28.92,0:16:30.28,Default,,0,0,0,,This is amazing, Roku.
+Dialogue: 0,0:16:30.64,0:16:33.40,Default,,0,0,0,,You're battling a volcano,\Nand you're winning.
+Dialogue: 0,0:16:33.48,0:16:37.12,Default,,0,0,0,,Unfortunately,\Nmy success didn't last, Aang.
+Dialogue: 0,0:16:37.32,0:16:40.08,Default,,0,0,0,,There was no way I could do it all.
+Dialogue: 0,0:17:02.36,0:17:04.40,Default,,0,0,0,,Battling the elements\Nwas hard enough,
+Dialogue: 0,0:17:04.64,0:17:07.24,Default,,0,0,0,,I had to do it\Nwhile I could barely breathe.
+Dialogue: 0,0:17:07.56,0:17:11.76,Default,,0,0,0,,The poisonous, volcanic gasses\Nwere overwhelming.
+Dialogue: 0,0:17:16.08,0:17:18.64,Default,,0,0,0,,It's all right, Fang.
+Dialogue: 0,0:17:18.84,0:17:21.76,Default,,0,0,0,,Get out of here, I'm fine.
+Dialogue: 0,0:17:43.64,0:17:44.84,Default,,0,0,0,,Need a hand, old friend?
+Dialogue: 0,0:17:45.52,0:17:46.92,Default,,0,0,0,,Sozin?
+Dialogue: 0,0:17:47.68,0:17:49.08,Default,,0,0,0,,There's not a moment to waste.
+Dialogue: 0,0:18:22.72,0:18:24.88,Default,,0,0,0,,Don't breathe the toxic gas.
+Dialogue: 0,0:18:35.16,0:18:37.92,Default,,0,0,0,,It's... Too much.
+Dialogue: 0,0:18:41.56,0:18:43.08,Default,,0,0,0,,Please...
+Dialogue: 0,0:18:45.04,0:18:48.40,Default,,0,0,0,,Without you,\Nall my plans are suddenly possible.
+Dialogue: 0,0:18:48.64,0:18:51.24,Default,,0,0,0,,I have a vision for the future, Roku.
+Dialogue: 0,0:19:24.24,0:19:27.80,Default,,0,0,0,,Who's... Wait, that's me, isn't it?
+Dialogue: 0,0:19:28.08,0:19:30.04,Default,,0,0,0,,Make sense of our past, Aang.
+Dialogue: 0,0:19:30.76,0:19:35.12,Default,,0,0,0,,And you will bring peace\Nand restore balance in the world.
+Dialogue: 0,0:19:35.28,0:19:36.36,Default,,0,0,0,,Roku?
+Dialogue: 0,0:19:36.76,0:19:38.80,Default,,0,0,0,,Roku...
+Dialogue: 0,0:19:39.96,0:19:43.16,Default,,0,0,0,,With Roku gone,\Nand the great comet returning
+Dialogue: 0,0:19:43.36,0:19:46.36,Default,,0,0,0,,the timing was perfect\Nto change the world.
+Dialogue: 0,0:19:46.96,0:19:50.24,Default,,0,0,0,,I knew the next Avatar\Nwould be born an air nomad.
+Dialogue: 0,0:19:50.96,0:19:53.80,Default,,0,0,0,,So I wiped out the air temples.
+Dialogue: 0,0:19:53.88,0:19:56.44,Default,,0,0,0,,But somehow, the new Avatar eluded me.
+Dialogue: 0,0:19:57.36,0:20:01.52,Default,,0,0,0,,I wasted the remainder\Nof my life searching in vain.
+Dialogue: 0,0:20:01.72,0:20:03.88,Default,,0,0,0,,I know he's hiding out there somewhere,
+Dialogue: 0,0:20:04.08,0:20:07.00,Default,,0,0,0,,the Fire Nation's greatest threat.
+Dialogue: 0,0:20:07.08,0:20:09.64,Default,,0,0,0,,The last airbender.
+Dialogue: 0,0:20:13.04,0:20:16.08,Default,,0,0,0,,That can't be it, where's the rest of it?
+Dialogue: 0,0:20:24.56,0:20:26.44,Default,,0,0,0,,You sent this, didn't you?
+Dialogue: 0,0:20:26.68,0:20:28.28,Default,,0,0,0,,I found the secret history.
+Dialogue: 0,0:20:28.44,0:20:31.72,Default,,0,0,0,,Which, by the way, should be renamed\N"The History Most People Already Know."
+Dialogue: 0,0:20:32.24,0:20:34.84,Default,,0,0,0,,The note said that I needed to know\Nabout my great-grandfather's death,
+Dialogue: 0,0:20:35.12,0:20:36.60,Default,,0,0,0,,but he was still alive in the end.
+Dialogue: 0,0:20:36.92,0:20:38.92,Default,,0,0,0,,No. He wasn't.
+Dialogue: 0,0:20:39.72,0:20:41.52,Default,,0,0,0,,What are you talking about?
+Dialogue: 0,0:20:41.60,0:20:44.76,Default,,0,0,0,,You have more than one great-grandfather,\NPrince Zuko.
+Dialogue: 0,0:20:45.12,0:20:47.60,Default,,0,0,0,,Sozin was your father's grandfather.
+Dialogue: 0,0:20:47.84,0:20:52.16,Default,,0,0,0,,Your mother's grandfather was Avatar Roku.
+Dialogue: 0,0:20:53.36,0:20:54.84,Default,,0,0,0,,Why are you telling me this?
+Dialogue: 0,0:20:55.04,0:20:59.52,Default,,0,0,0,,Because understanding the struggle\Nbetween your two great-grandfathers
+Dialogue: 0,0:20:59.60,0:21:03.80,Default,,0,0,0,,can help you better understand\Nthe battle within yourself.
+Dialogue: 0,0:21:06.04,0:21:09.44,Default,,0,0,0,,Evil and good are always\Nat war inside you, Zuko.
+Dialogue: 0,0:21:09.60,0:21:12.04,Default,,0,0,0,,It is your nature, your legacy.
+Dialogue: 0,0:21:12.32,0:21:14.88,Default,,0,0,0,,But, there is a bright side.
+Dialogue: 0,0:21:16.20,0:21:20.12,Default,,0,0,0,,What happened generations ago\Ncan be resolved now.
+Dialogue: 0,0:21:20.56,0:21:21.88,Default,,0,0,0,,By you.
+Dialogue: 0,0:21:22.00,0:21:27.20,Default,,0,0,0,,Because of your legacy, you alone\Ncan cleanse the sins of our family,
+Dialogue: 0,0:21:27.28,0:21:29.00,Default,,0,0,0,,and the Fire Nation.
+Dialogue: 0,0:21:29.44,0:21:32.28,Default,,0,0,0,,Born in you, along with all this strife
+Dialogue: 0,0:21:32.48,0:21:36.92,Default,,0,0,0,,is the power\Nto restore balance to the world.
+Dialogue: 0,0:21:41.48,0:21:44.48,Default,,0,0,0,,This is a royal artifact.
+Dialogue: 0,0:21:45.40,0:21:48.76,Default,,0,0,0,,It's supposed to be worn\Nby the crown prince.
+Dialogue: 0,0:21:57.44,0:22:00.52,Default,,0,0,0,,You mean, after all Roku\Nand Sozin went through together,
+Dialogue: 0,0:22:00.60,0:22:04.12,Default,,0,0,0,,even after Roku showed him mercy,\NSozin betrayed him like that?
+Dialogue: 0,0:22:04.60,0:22:07.08,Default,,0,0,0,,It's like these people are born bad.
+Dialogue: 0,0:22:07.16,0:22:08.56,Default,,0,0,0,,No, that's wrong.
+Dialogue: 0,0:22:08.84,0:22:11.24,Default,,0,0,0,,I don't think that was the point\Nof what Roku showed me at all.
+Dialogue: 0,0:22:11.76,0:22:13.00,Default,,0,0,0,,Then what was the point?
+Dialogue: 0,0:22:13.32,0:22:16.08,Default,,0,0,0,,Roku was just as much Fire Nation\Nas Sozin was, right?
+Dialogue: 0,0:22:16.44,0:22:20.16,Default,,0,0,0,,If anything, their story proves anyone's\Ncapable of great good and great evil.
+Dialogue: 0,0:22:20.68,0:22:23.24,Default,,0,0,0,,Everyone, even the Fire Lord\Nand the Fire Nation,
+Dialogue: 0,0:22:23.32,0:22:25.44,Default,,0,0,0,,have to be treated like\Nthey're worth giving a chance.
+Dialogue: 0,0:22:26.00,0:22:27.96,Default,,0,0,0,,And I also think it was about friendships.
+Dialogue: 0,0:22:29.08,0:22:32.28,Default,,0,0,0,,Do you really think friendships\Ncan last more than one lifetime?
+Dialogue: 0,0:22:33.84,0:22:35.48,Default,,0,0,0,,I don't see why not.
+Dialogue: 0,0:22:35.60,0:22:38.60,Default,,0,0,0,,Well, scientifically speaking,\Nthere's no way to prove that...
+Dialogue: 0,0:22:38.68,0:22:40.64,Default,,0,0,0,,Sokka, just hold hands.
